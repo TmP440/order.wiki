@@ -16,8 +16,6 @@
 
 Структура репозитория
 
-![image](https://user-images.githubusercontent.com/74297609/219314245-c8cdf3e1-2646-4b8d-a701-b9667e96fcd5.png)
-
 Диаграмма классов
 
 UseCase
