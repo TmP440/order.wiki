@@ -16,7 +16,7 @@
 
 [Структура репозитория](https://github.com/TmP440/order/wiki/Структура-репозитория)
 
-Диаграмма классов
+[Диаграмма классов](https://github.com/TmP440/order/wiki/Диаграмма-классов)
 
 UseCase
 
