@@ -18,7 +18,7 @@
 
 [Диаграмма классов](https://github.com/TmP440/order/wiki/Диаграмма-классов)
 
-UseCase
+[UseCase](https://github.com/TmP440/order/wiki/UseCase)
 
 Doxigen
 
