@@ -20,10 +20,10 @@
 
 [UseCase](https://github.com/TmP440/order/wiki/UseCase)
 
-Doxigen
+[Doxigen](https://github.com/TmP440/order/wiki/Doxigen)
 
-Dockerfile
+[Dockerfile](https://github.com/TmP440/order/wiki/Dockerfile)
 
-Стратегия тестирования
+[Стратегия тестирования](https://github.com/TmP440/order/wiki/Стратегия-тестирования)
 
-Спецификация требований
+[Спецификация требований](https://github.com/TmP440/order/wiki/Спецификация-требований)
