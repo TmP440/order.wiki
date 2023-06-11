@@ -25,4 +25,4 @@
 
 [Стратегия тестирования](https://github.com/TmP440/order/wiki/Стратегия-тестирования)
 
-[Спецификация требований](https://github.com/TmP440/order/wiki/Спецификация-требований)
+[Спецификация требований](https://docs.google.com/spreadsheets/d/1j6ASgzjPDO4ivcHBzUCdVduXcAWD2HsQPE5pAWN9K3c/edit#gid=0)
